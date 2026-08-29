@@ -1,4 +1,4 @@
-# Hi 👋, I'm Aman Rana
+# Hi 👋, I'm Aman Singh Rana
 
 ### ☕ Aspiring Java Backend Developer
 
